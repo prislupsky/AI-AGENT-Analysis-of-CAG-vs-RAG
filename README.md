@@ -15,7 +15,7 @@ This project implements a demonstrator agent that compares the Cache-Augmented G
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/wahidpanda/AI-AGENT-Analysis-of-CAG-vs-RAG
+git clone https://github.com/work-dump/AI-AGENT-Analysis-of-CAG-vs-RAG
 cd CAG vs RAG Comparison AI AGENT
 ```
 
